@@ -95,63 +95,34 @@ export const courseCategories: CourseCategory[] = [
     label: "Nino & Andra Dance Academy",
     courses: [
       {
-        title: "Pre Danza",
-        age: "3-5 anni",
-        description: "Un primo percorso nel movimento pensato per sviluppare coordinazione, musicalita e fiducia attraverso il gioco.",
-        image: "/sunriseforever-bounce-5277075.jpg",
-        Icon: Zap,
-      },
-      {
         title: "Baby Dance",
         age: "Bambini",
         description: "Lezioni dinamiche per avvicinare i piu piccoli alla danza con ritmo, espressivita e divertimento.",
-        image: "/karenbond-ballet-1409894.jpg",
+        image: "/NinonAndra/bambini.jpg",
         Icon: Flame,
       },
       {
         title: "Danze Coreografiche",
         age: "Percorso artistico",
         description: "Coreografie curate per rafforzare tecnica, interpretazione e presenza scenica in gruppo.",
-        image: "/hdemia/crossfitness.jpg",
+        image: "/NinonAndra/DanzeCoreografiche.jpg",
         Icon: Wind,
-      },
-      {
-        title: "Duo a Tema",
-        age: "Lavoro in coppia",
-        description: "Percorsi coreografici costruiti su temi e interpretazioni condivise, con attenzione a musicalita e sincronia.",
-        image: "/sunriseforever-bounce-5277075.jpg",
-        Icon: Heart,
       },
       {
         title: "Duo Synchro Latin",
         age: "Tecnica e sincronismo",
         description: "Allenamento dedicato alla precisione, all'energia e all'intesa necessarie nelle performance synchro latin.",
-        image: "/karenbond-ballet-1409894.jpg",
+        image: "/NinonAndra/latino.jpg",
         Icon: Star,
-      },
-      {
-        title: "Balli di Coppia",
-        age: "Per tutte le eta",
-        description: "Lezioni pensate per chi vuole vivere la danza in coppia con tecnica, eleganza e coinvolgimento.",
-        image: "/hdemia/crossfitness.jpg",
-        Icon: Users,
-      },
-      {
-        title: "Social Dance",
-        age: "Socialita e movimento",
-        description: "Un ambiente accogliente dove ballare, divertirsi e migliorare il proprio stile insieme agli altri.",
-        image: "/sunriseforever-bounce-5277075.jpg",
-        Icon: Calendar,
       },
     ],
   },
 ]
 
 export const featuredGalleryPhotos: { src: string; alt: string }[] = [
-  { src: "/Promise/nostirmomenti.jpg", alt: "Nino & Andra Dance Academy momento 1" },
-  { src: "/Promise/nostirmomenti1.jpg", alt: "Nino & Andra Dance Academy momento 2" },
-  { src: "/Promise/nostirmomenti2.jpg", alt: "Nino & Andra Dance Academy momento 3" },
-  { src: "/Promise/nostirmomenti3.jpg", alt: "Nino & Andra Dance Academy momento 4" },
+  { src: "/NinonAndra/nostrimomenti1.jpg", alt: "Nino & Andra Dance Academy momento 1" },
+  { src: "/NinonAndra/nostrimomenti2.jpg", alt: "Nino & Andra Dance Academy momento 2" },
+  { src: "/NinonAndra/nostrimomenti3.jpg", alt: "Nino & Andra Dance Academy momento 3" },
 ]
 
 export const allGalleryPhotos = [

@@ -24,12 +24,12 @@ const dancingScript = Dancing_Script({
   display: 'swap',
 })
 
-const siteUrl = 'https://v0-dance-studio-prototype-promise.vercel.app'
+const siteUrl = 'https://v0-prototype-nino-andra-dance-acade.vercel.app'
 const siteName = 'Nino & Andra Dance Academy'
 const siteTitle = 'Nino & Andra Dance Academy | Scuola di danza a Gragnano'
 const siteDescription =
   'Nino & Andra Dance Academy e una scuola di danza a Gragnano con corsi di Pre Danza, Baby Dance, Danze Coreografiche, Duo a Tema, Duo Synchro Latin, Balli di Coppia e Social Dance.'
-const ogImage = `${siteUrl}/Promise/OGpromise.jpg`
+const ogImage = `${siteUrl}/NinonAndra/ogimage.jpg`
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

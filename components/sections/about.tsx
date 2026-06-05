@@ -23,7 +23,7 @@ export function AboutSection({ isVisible, setSectionRef }: AboutSectionProps) {
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-border bg-secondary">
             <Image
-              src="/Promise/chisiamo.jpg"
+              src="/NinonAndra/chisiamo.jpg"
               alt="Nino & Andra Dance Academy"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
